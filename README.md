@@ -1,19 +1,20 @@
 <p align="center">
-  <img src="public/brand/murmur-logo.svg" width="360" alt="Manas AI" />
+  <img src="public/brand/manas-ai-logo.svg" width="360" alt="Manas AI" />
 </p>
 
 <p align="center"><strong>Turn one complex goal into a live, durable, validated agent swarm.</strong></p>
 <p align="center">Plan · Delegate · Execute · Validate · Synthesize</p>
+<p align="center"><sub>Built by <a href="https://github.com/manas23sanam">Manas Ranjan</a> and <a href="https://github.com/mightbeanshuu">Anshu Aman</a></sub></p>
 
 <p align="center">
-  <a href="https://github.com/mightbeanshuu/murmur/actions/workflows/ci.yml"><img src="https://github.com/mightbeanshuu/murmur/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
+  <a href="https://github.com/manas23sanam/manas-ai/actions/workflows/ci.yml"><img src="https://github.com/manas23sanam/manas-ai/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="MIT License" /></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="Contributions welcome" /></a>
 </p>
 
 
 <p align="center">
-  <img src="social-assets/murmur-iphone-loop-4x5.gif" width="480" alt="Manas AI live agent swarm product walkthrough" />
+  <img src="social-assets/manas-ai-iphone-loop-4x5.gif" width="480" alt="Manas AI live agent swarm product walkthrough" />
 </p>
 
 Manas AI is a production-oriented orchestration workspace and an inspectable engineering portfolio project. A planner creates a task DAG, workers execute ready tasks in parallel, mode-aware validation can request focused revisions, and a synthesizer produces the final answer while React Flow renders every event.

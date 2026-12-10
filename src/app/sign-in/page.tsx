@@ -33,7 +33,7 @@ export default async function SignInPage() {
           <MurmurBrand tagline="Live agent swarm orchestration" />
           <a
             className="murmur-auth-source"
-            href="https://github.com/mightbeanshuu/murmur"
+            href="https://github.com/manas23sanam/manas-ai"
             target="_blank"
             rel="noreferrer"
           >

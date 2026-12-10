@@ -1,10 +1,10 @@
-# Murmur — Resume Description (verified 2026-08-19)
+# Manas AI — Resume Description (verified 2026-08-19)
 
-**Repo:** https://github.com/mightbeanshuu/murmur
+**Repo:** https://github.com/manas23sanam/manas-ai
 
 ## Resume bullets (current, verified against source)
 
-**MURMUR — Event-Driven AI Agent-Swarm Orchestrator**
+**MANAS AI — Event-Driven AI Agent-Swarm Orchestrator**
 *Go · gRPC · WebSockets · Kafka · PostgreSQL · Redis · Stripe · Next.js*
 
 - Engineered a distributed orchestrator where a planner decomposes one goal into a concurrent **task DAG**; parallel workers execute, validators request revisions, and a synthesizer merges results, streamed live to a React Flow graph over a **WebSocket with automatic SSE fallback**.

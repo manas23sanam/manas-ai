@@ -9,20 +9,20 @@ export const metadata: Metadata = {
   description:
     "Watch a swarm of AI agents self-organize to solve what one agent can't: plan, delegate, validate, and synthesize — live.",
   icons: {
-    icon: "/brand/murmur-mark.svg",
-    shortcut: "/brand/murmur-mark.svg",
-    apple: "/brand/murmur-mark.svg",
+    icon: "/brand/manas-ai-mark.svg",
+    shortcut: "/brand/manas-ai-mark.svg",
+    apple: "/brand/manas-ai-mark.svg",
   },
   openGraph: {
     title: "Manas AI — Live agent swarm orchestration",
     description: "Turn one complex goal into a live, durable, validated agent swarm.",
-    images: [{ url: "/brand/murmur-social-preview.png", width: 1280, height: 640 }],
+    images: [{ url: "/brand/manas-ai-social-preview.png", width: 1280, height: 640 }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Manas AI — Live agent swarm orchestration",
     description: "Turn one complex goal into a live, durable, validated agent swarm.",
-    images: ["/brand/murmur-social-preview.png"],
+    images: ["/brand/manas-ai-social-preview.png"],
   },
 };
 
