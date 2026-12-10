@@ -35,11 +35,11 @@ export function AmbientRelayVideo() {
         loop
         muted
         playsInline
-        poster="/media/murmur-relay-poster.jpg"
+        poster="/media/manas-ai-relay-poster.jpg"
         preload="metadata"
         tabIndex={-1}
       >
-        <source src="/media/murmur-relay-loop.mp4" type="video/mp4" />
+        <source src="/media/manas-ai-relay-loop.mp4" type="video/mp4" />
       </video>
     </div>
   );

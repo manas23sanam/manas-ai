@@ -8,7 +8,7 @@ tools. Reports about any of that are welcome.
 
 Report privately through GitHub, not in a public issue:
 
-**[Open a private security advisory](https://github.com/mightbeanshuu/murmur/security/advisories/new)**
+**[Open a private security advisory](https://github.com/manas23sanam/manas-ai/security/advisories/new)**
 
 Please include the affected version or commit, what an attacker gains, and the
 smallest reproduction you have. A curl command or a failing test is ideal.

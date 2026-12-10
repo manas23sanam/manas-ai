@@ -44,7 +44,7 @@ export default async function Home({
           <a
             aria-label="View Manas AI source on GitHub"
             className="murmur-icon-link"
-            href="https://github.com/mightbeanshuu/murmur"
+            href="https://github.com/manas23sanam/manas-ai"
             target="_blank"
             rel="noreferrer"
           >

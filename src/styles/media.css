@@ -26,5 +26,5 @@
 
 @media (prefers-reduced-motion: reduce) {
   .murmur-relay-media video { display: none; }
-  .murmur-relay-media { background: url("/media/murmur-relay-poster.jpg") center / cover no-repeat; }
+  .murmur-relay-media { background: url("/media/manas-ai-relay-poster.jpg") center / cover no-repeat; }
 }
